@@ -15,7 +15,7 @@ print("Ollama model initialized successfully!")
 
 # 3. Define prompt
 prompt = """
-Suggest exactly 5 healthy breakfast ideas.
+Suggest exactly 5 unique healthy breakfast ideas. Every idea must use a completely different main ingredient and must not repeat another idea.
 
 Rules:
 1. Give exactly 5 ideas.
@@ -24,6 +24,7 @@ Rules:
 4. Do not give any introduction.
 5. Suggest healthy breakfast options.
 6. Prefer balanced options with protein, fiber, and nutritious ingredients.
+7. Use a different breakfast type for every idea (for example: porridge, smoothie, toast, yogurt bowl, and savory dish).
 """
 
 # 4. Invoke the model
